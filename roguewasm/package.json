@@ -3,7 +3,7 @@
     "html-webpack-plugin": "^5.6.3",
     "rot-js": "^2.2.1",
     "text-encoding": "^0.7.0",
-    "webpack": "^5.101.0",
+    "webpack": "^5.105.0",
     "webpack-dev-server": "^5.2.2"
   },
   "devDependencies": {
